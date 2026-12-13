@@ -104,3 +104,6 @@ I also advise teams on smart contract architecture, SDK and developer tooling, a
 </td>
 </tr>
 </table>
+
+<!-- repovitals camo test -->
+[![RepoVitals agent setup](https://repovitals.dev/c/marc-aurele-besner.svg?theme=dark#gh-dark-mode-only)](https://repovitals.dev/u/marc-aurele-besner)
